@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**kritikumari22/kritikumari22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Kriti Kumari 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science Engineering Student  
+🏫 KR Mangalam University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- HTML
+- CSS
+- JavaScript
+- Linux
+- Git & GitHub
+
+## Projects
+
+### DeveloperPortfolio
+A collection of my technical learning, Linux commands, shell scripts, API experiments, and portfolio work.
+
+🔗 [View DeveloperPortfolio](https://github.com/kritikumari22/DeveloperPortfolio)
+
+## Currently Learning
+- Programming with Python
+- Web Development
+- Data Structures and Algorithms
+
+## Connect With Me
+- GitHub: https://github.com/kritikumari22
+- LinkedIn: Add your LinkedIn profile URL
